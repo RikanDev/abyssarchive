@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아비스 대모험 아카이브 | Abyss Great Adventure Archive</title>
+<meta name="description" content="2006년 야후 꾸러기에서 만난 아비스 대모험. 일러스트, 게임 화면, 웹툰과 배경음악을 보존하고 잃어버린 자료를 찾습니다.">
+<link rel="stylesheet" href="style.css"><script defer src="data.js"></script><script defer src="app.js"></script></head>
+<body><header><div class="wrap bar">
+<a href="#home" class="brand">아비스 아카이브</a>
+<nav><a href="#gallery">자료 전시</a><a href="#guide">게임 도감</a><a href="#comics">웹툰</a><button data-open="about">아카이브 소개</button></nav>
+<div class="actions"><button id="sound" aria-expanded="false"><i data-icon="music"></i>BGM</button><button class="blue" data-open="report"><i data-icon="mail"></i>자료 제보</button></div>
+<aside id="player" hidden><div class="row"><strong>배경음악</strong><button aria-label="재생 목록 닫기" data-icon="close" id="hide"></button></div><audio preload="metadata"></audio>
+<div id="now" aria-live="polite"></div>
+<div class="transport"><button id="play" aria-label="재생">▶</button><span id="elapsed">0:00</span><input type="range" id="seek" min="0" max="0" step=".1" value="0" aria-label="재생 위치"><span id="duration">0:00</span>
+<button id="volumeBtn" aria-expanded="false" aria-label="음량 조절">음량</button></div>
+<div id="volumeBox" hidden><input type="range" id="volume" min="0" max="100" value="45" aria-label="음량"><output id="level">45%</output></div>
+<div id="modes" aria-label="재생 방식"><button data-mode="one">1곡 반복</button><button data-mode="order">전체 순차 재생</button><button data-mode="loop">랜덤 루프</button></div><div id="tracks"></div></aside>
+</div></header>
+<main class="wrap"><section id="hero">
+<img id="cover" src="media2/164.jpg" alt="루시와 리안, 성벽에서">
+<div class="intro"><small>ABYSS GREAT ADVENTURE ARCHIVE</small>
+<h1>아비스 대모험<br><span>아카이브</span><b aria-hidden="true">✦</b></h1>
+<p>2006년부터 2010년까지 야후 꾸러기에서 만난<br>아비스 대모험의 기록을 보존하는 온라인 박물관입니다.</p>
+<div class="pager"><button id="prev" aria-label="이전 전시" data-icon="left"></button><strong id="slide">01</strong> / 04<button id="next" aria-label="다음 전시" data-icon="right"></button></div></div>
+<button id="caption"></button></section>
+<section id="catalog"><div class="row heading"><h2 id="title"></h2>
+<label><i data-icon="search"></i><input id="query" type="search" aria-label="자료 검색" placeholder="자료명, 키워드 검색"></label></div>
+<div id="filters"></div><div id="subs"></div><div id="trail"></div><div id="notice"></div><div id="results"></div><button id="more">더 보기</button></section>
+<section class="call"><div><h3>아직 찾지 못한 모험의 조각들</h3>사라진 자료나 잘못된 정보를 발견하셨다면 <button class="copy">rikandev@gmail.com</button>으로 알려주세요.</div><button class="blue" data-open="report">제보 기준 보기 <i data-icon="right"></i></button></section>
+</main>
+<footer class="wrap">아비스 대모험 아카이브 · 비공식 보존 프로젝트 <a href="#home">맨 위로 ↑</a></footer>
+<dialog id="about"><article><h2>아카이브 소개</h2><p>아비스 대모험은 2006년 야후 꾸러기에서 서비스를 시작해 2010년 문을 닫은 플래시 웹 게임입니다.</p><p>이곳은 그 시절의 일러스트와 게임 화면, 웹툰, 음악을 모은 비공식 온라인 박물관입니다. 원본 파일을 그대로 전시하며 팬아트와 AI 업스케일 자료는 사용하지 않습니다.</p><h3>기록의 빈칸</h3><p>아직 발견되지 않은 자료가 많습니다. 이미지가 남아 있어도 등장인물의 이름을 모르거나 장소를 추정해야 하는 경우가 있습니다. 도감에 옮긴 당시 설명과 기존 기록에도 오류가 있을 수 있습니다.</p><button class="blue" data-open="report">자료 제보 및 오류 정정</button></article></dialog>
+<dialog id="report"><article><h2>자료 제보</h2><p>보관해 둔 게임 화면이나 잃어버린 웹툰을 찾고 있습니다. 이름이 불분명한 인물과 장소, 잘못된 설명에 대한 정정도 환영합니다.</p>
+<ul><li>아직 이곳에 없는 공식 자료와 당시 게임 스크린샷을 받습니다.</li><li>이미 보존된 자료는 화질이나 해상도가 더 좋은 원본만 받습니다.</li><li>팬아트, 비공식 2차 창작물, AI 업스케일 자료는 제외합니다.</li></ul><p>가능하다면 자료의 출처와 기억하시는 내용을 함께 적어 주세요.</p><button class="blue copy">rikandev@gmail.com · 복사</button></article></dialog>
+<dialog id="missing"><article>이 회차는 보존되지 않았습니다.</article></dialog>
+<dialog id="viewer"><div id="detail"></div></dialog>
+</body></html>
